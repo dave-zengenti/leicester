@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northcombe SU</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="img/favicon.svg">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-link"><img src="img/logo.svg" alt="logo" width="230" height="48"></a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="index.html#whats-on" class="nav-link">What's on</a>
+        <a href="#/societies" class="nav-link">Societies</a>
+        <a href="#/sport" class="nav-link">Sport</a>
+        <a href="#/advice" class="nav-link">Advice</a>
+        <a href="#/shop" class="nav-link">Shop</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
+        </button>
+        <a href="#/login" class="btn btn-secondary btn-small">Log in</a>
+      </div>
+    </div>
+    <div class="ticker">
+      <div class="ticker-track">
+        <span class="ticker-group">Winter Ball tickets are selling fast &nbsp;&bull;&nbsp; Hack Northcombe sign-ups close Friday &nbsp;&bull;&nbsp; Open mic night is sold out &nbsp;&bull;&nbsp; Free flu jabs at the Advice Centre this week &nbsp;&bull;&nbsp; Late opening at the Library Caf&eacute; during exams &nbsp;&bull;</span>
+        <span class="ticker-group" aria-hidden="true">Winter Ball tickets are selling fast &nbsp;&bull;&nbsp; Hack Northcombe sign-ups close Friday &nbsp;&bull;&nbsp; Open mic night is sold out &nbsp;&bull;&nbsp; Free flu jabs at the Advice Centre this week &nbsp;&bull;&nbsp; Late opening at the Library Caf&eacute; during exams &nbsp;&bull;</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Northcombe University Students' Union</p>
+          <h1>Your union. <span class="highlight">Your uni life.</span></h1>
+          <p class="hero-intro">Tickets, societies, sport and free, confidential advice &mdash; run by students, for students.</p>
+          <div class="hero-ctas">
+            <a href="event.html" class="btn btn-primary">Get Winter Ball tickets</a>
+            <a href="#whats-on" class="btn btn-secondary">See what's on</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="img/hero.svg" alt="" width="560" height="460">
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-actions">
+      <div class="container cards-row">
+        <article class="card action-card">
+          <span class="icon-badge icon-badge--purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path><path d="M13 5v2"></path><path d="M13 17v2"></path><path d="M13 11v2"></path></svg>
+          </span>
+          <h2>Buy tickets</h2>
+          <p>Club nights, gigs, balls and quizzes. Book your place in seconds.</p>
+          <a href="#whats-on" class="card-link">Browse events
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </a>
+        </article>
+
+        <article class="card action-card">
+          <span class="icon-badge icon-badge--lime">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </span>
+          <h2>Join a society</h2>
+          <p>Find your people among 200+ student-led societies.</p>
+          <form class="inline-search" action="#/societies" method="get">
+            <input type="search" id="society-search" name="q" placeholder="e.g. Computing" aria-label="Search societies">
+            <button type="submit" class="btn btn-primary">Search</button>
+          </form>
+        </article>
+
+        <article class="card action-card">
+          <span class="icon-badge icon-badge--sun">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+          </span>
+          <h2>Get advice</h2>
+          <p>Free, confidential help with housing, money and your course.</p>
+          <a href="#support" class="card-link">Talk to an adviser
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="whats-on" id="whats-on">
+      <div class="container">
+        <div class="section-header header-row">
+          <div>
+            <h2>What's on</h2>
+            <p>The biggest nights coming up on campus.</p>
+          </div>
+          <a href="#/events" class="view-all">View all events
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </a>
+        </div>
+
+        <div class="events-row">
+          <article class="card event-card">
+            <div class="event-media">
+              <img src="img/winter-ball.svg" width="600" height="340" alt="image 1">
+              <div class="date-badge" aria-hidden="true"><span class="date-month">Feb</span><span class="date-day">06</span></div>
+            </div>
+            <div class="event-body">
+              <div class="event-title">Winter Ball</div>
+              <p class="event-meta">7pm &middot; Northcombe Assembly Rooms</p>
+              <p class="event-price">From &pound;25 <span class="status-dot status-dot--few"></span></p>
+              <a href="event.html" class="read-more">Read more
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <div class="event-media">
+              <img src="img/hackathon.svg" width="600" height="340" alt="DSC-2432">
+              <div class="date-badge" aria-hidden="true"><span class="date-month">Jan</span><span class="date-day">22</span></div>
+            </div>
+            <div class="event-body">
+              <div class="event-title">Hack Northcombe</div>
+              <p class="event-meta">6pm &middot; Computer Science Building</p>
+              <p class="event-price">Free <span class="status-dot status-dot--available"></span></p>
+              <a href="#/hackathon" class="read-more">Read more
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <div class="event-media">
+              <img src="img/open-mic.svg" width="600" height="340" alt="event photo">
+              <div class="date-badge" aria-hidden="true"><span class="date-month">Jan</span><span class="date-day">28</span></div>
+            </div>
+            <div class="event-body">
+              <div class="event-title">Open mic night</div>
+              <p class="event-meta">8pm &middot; The Venue</p>
+              <p class="event-price">&pound;5 <span class="status-dot status-dot--sold"></span></p>
+              <a href="#/open-mic" class="read-more">Read more
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="legend">
+          <span><span class="status-dot status-dot--available"></span> Available</span>
+          <span><span class="status-dot status-dot--few"></span> Few left</span>
+          <span><span class="status-dot status-dot--sold"></span> Sold out</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="support" id="support">
+      <div class="container">
+        <div class="section-header">
+          <h2>Get support</h2>
+          <p>Free, independent and confidential &mdash; whatever's going on.</p>
+        </div>
+        <div class="tabs">
+          <div class="tabs-row" role="tablist" aria-label="Get support">
+            <button type="button" class="tab-btn active" id="tab-housing" role="tab" aria-selected="true" aria-controls="panel-housing" tabindex="0">Housing</button>
+            <button type="button" class="tab-btn" id="tab-money" role="tab" aria-selected="false" aria-controls="panel-money" tabindex="-1">Money</button>
+            <button type="button" class="tab-btn" id="tab-wellbeing" role="tab" aria-selected="false" aria-controls="panel-wellbeing" tabindex="-1">Wellbeing</button>
+          </div>
+          <div class="tab-panel active" id="panel-housing" role="tabpanel" aria-labelledby="tab-housing">
+            <p>Problems with a landlord, a deposit or damp? Our advisers can check your tenancy agreement before you sign anything.</p>
+            <div class="links-grid">
+              <div class="links-col">
+                <a href="#/tenancy-check">Check a tenancy agreement</a>
+                <a href="#/deposits">Get your deposit back</a>
+                <a href="#/repairs">Repairs and damp</a>
+              </div>
+              <div class="links-col">
+                <a href="#/house-hunting">House-hunting guide</a>
+                <a href="#/halls">Problems in halls</a>
+                <a href="#/council-tax">Council tax exemption</a>
+              </div>
+            </div>
+          </div>
+          <div class="tab-panel" id="panel-money" role="tabpanel" aria-labelledby="tab-money" hidden>
+            <p>Struggling with money? You might be able to get emergency funding, and we can help you plan a budget that works.</p>
+            <div class="links-grid">
+              <div class="links-col">
+                <a href="#/hardship-fund">Apply to the hardship fund</a>
+                <a href="#/budgeting">Budgeting basics</a>
+                <a href="#/student-finance">Student Finance problems</a>
+              </div>
+              <div class="links-col">
+                <a href="#/jobs">Find a part-time job</a>
+                <a href="#/cost-of-living">Cost of living support</a>
+                <a href="#/breakfast-club">Free breakfast club</a>
+              </div>
+            </div>
+          </div>
+          <div class="tab-panel" id="panel-wellbeing" role="tabpanel" aria-labelledby="tab-wellbeing" hidden>
+            <p>Talk to someone today. Our wellbeing team can help you find the right support, in person or online.</p>
+            <div class="links-grid">
+              <div class="links-col">
+                <a href="#/wellbeing-chat">Book a wellbeing chat</a>
+                <a href="#/out-of-hours">Out-of-hours support</a>
+                <a href="#/report-and-support">Report and Support</a>
+              </div>
+              <div class="links-col">
+                <a href="#/peer-support">Peer support groups</a>
+                <a href="#/sexual-health">Sexual health clinic</a>
+                <a href="#/mindfulness">Mindfulness sessions</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-mark">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6z"></path></svg>
+          </span>
+          <div>
+            <strong>Northcombe SU</strong>
+            <span>Northcombe University Students' Union</span>
+          </div>
+        </div>
+        <div class="social">
+          <a href="https://instagram.com" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="https://tiktok.com" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3c.4 2.6 2.2 4.4 5 4.7v3.1c-1.9 0-3.6-.6-5-1.6v6.3a5.5 5.5 0 1 1-5.5-5.5c.3 0 .7 0 1 .1v3.2a2.3 2.3 0 1 0 1.3 2.2V3z"></path></svg>
+          </a>
+          <a href="https://youtube.com" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z"></path><polygon points="10 15 15 12 10 9"></polygon></svg>
+          </a>
+          <a href="https://facebook.com" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h2>Get involved</h2>
+          <ul>
+            <li><a href="#/societies">Societies</a></li>
+            <li><a href="#/sport">Sports clubs</a></li>
+            <li><a href="#/volunteering">Volunteering</a></li>
+            <li><a href="#/course-reps">Course reps</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Support</h2>
+          <ul>
+            <li><a href="#/advice">Advice centre</a></li>
+            <li><a href="#/wellbeing">Wellbeing</a></li>
+            <li><a href="#/report-and-support">Report and Support</a></li>
+            <li><a href="#/hardship-fund">Hardship fund</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Your union</h2>
+          <ul>
+            <li><a href="#/about">About us</a></li>
+            <li><a href="#/elections">Elections</a></li>
+            <li><a href="#/jobs">Jobs at the SU</a></li>
+            <li><a href="#/contact">Contact us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Visit</h2>
+          <ul>
+            <li><a href="#/opening-times">Opening times</a></li>
+            <li><a href="#/find-us">Find us</a></li>
+            <li><a href="#/the-venue">The Venue</a></li>
+            <li><a href="#/shop">SU Shop</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-fine">
+        <p>&copy; 2026 Northcombe University Students' Union</p>
+        <p><a href="#/privacy">Privacy</a> &middot; <a href="#/cookies">Cookies</a> &middot; <a href="#/accessibility">Accessibility statement</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="backdrop" id="prize-backdrop" hidden></div>
+  <div class="modal" id="prize-modal" role="dialog" aria-modal="true" aria-labelledby="prize-title" hidden>
+    <span class="modal-close">&times;</span>
+    <span class="icon-badge icon-badge--lime">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path><path d="M13 5v2"></path><path d="M13 17v2"></path><path d="M13 11v2"></path></svg>
+    </span>
+    <h2 class="modal-title" id="prize-title">Win 2 Winter Ball tickets</h2>
+    <p id="prize-text">Pop your email in for a chance to win a pair of Standard tickets. We'll pick a winner on 1 February.</p>
+    <form class="modal-form" id="prize-form" novalidate>
+      <input type="email" name="email" autocomplete="email" placeholder="Your email" aria-label="Your email">
+      <button type="submit" class="btn btn-primary">Enter the draw</button>
+    </form>
+    <p class="modal-small">By entering you agree to get emails from Northcombe SU. Unsubscribe any time.</p>
+  </div>
+
+  <section class="cookie-banner" id="cookie-banner" aria-label="Cookie consent" hidden>
+    <div class="container cookie-inner">
+      <p><strong>We use cookies.</strong> Some keep this site working; others help us understand how it's used. Read our <a href="#/cookies">cookie policy</a>.</p>
+      <div class="cookie-actions">
+        <button type="button" class="btn btn-light" data-consent="essential">Reject non-essential</button>
+        <button type="button" class="btn btn-primary" data-consent="all">Accept all</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

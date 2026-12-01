@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="520" viewBox="0 0 380 520">
+  <defs>
+    <linearGradient id="ps-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E1580"/><stop offset="1" stop-color="#1B1530"/></linearGradient>
+  </defs>
+  <rect width="380" height="520" fill="url(#ps-bg)"/>
+  <g fill="#FFFFFF" opacity="0.55">
+    <circle cx="40" cy="40" r="3"/><circle cx="330" cy="110" r="2.5"/><circle cx="70" cy="200" r="2"/><circle cx="350" cy="250" r="3"/>
+    <circle cx="30" cy="330" r="2.5"/><circle cx="340" cy="420" r="2"/><circle cx="120" cy="480" r="3"/><circle cx="260" cy="30" r="2"/>
+  </g>
+  <path d="M344 18l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#C9F26B"/>
+  <path d="M52 420l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#FFC93C"/>
+  <text x="190" y="66" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#C9F26B">NORTHCOMBE SU PRESENTS</text>
+  <text x="190" y="152" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="70" font-weight="800" fill="#FFFFFF">WINTER</text>
+  <text x="190" y="220" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="70" font-weight="800" fill="#FFC93C">BALL</text>
+  <text x="190" y="268" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">SATURDAY 6 FEBRUARY</text>
+  <text x="190" y="294" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">7PM &#8211; 1AM</text>
+  <text x="190" y="322" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1" fill="#D9D3F0">NORTHCOMBE ASSEMBLY ROOMS</text>
+  <rect x="150" y="346" width="80" height="3" rx="1.5" fill="#C9F26B"/>
+  <text x="190" y="386" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="1" fill="#C9F26B">BLACK TIE OPTIONAL</text>
+  <text x="190" y="412" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="1" fill="#C9F26B">LAST ENTRY 10PM</text>
+  <text x="190" y="470" text-anchor="middle" font-family="Plus Jakarta Sans, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#FFFFFF">18+ &#183; BRING YOUR STUDENT ID</text>
+</svg>
