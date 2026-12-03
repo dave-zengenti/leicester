@@ -160,21 +160,45 @@
     var dialog = document.getElementById('confirmation');
     var dialogBackdrop = document.getElementById('dialog-backdrop');
 
+    var formError = document.getElementById('form-error');
+    var rules = [
+      { id: 'full-name', test: /\S/, message: 'Error' },
+      { id: 'email', test: /^\S+@\S+\.\S+$/, message: 'Invalid input' },
+      { id: 'student-id', test: /^\d{9}$/, message: 'Validation error: STU_ID_FMT', clear: true }
+    ];
+
+    var showError = function (after, message) {
+      var note = document.createElement('span');
+      note.className = 'field-error';
+      note.textContent = message;
+      after.insertAdjacentElement('afterend', note);
+    };
+
     form.addEventListener('submit', function (event) {
       event.preventDefault();
       var valid = true;
-      ['full-name', 'email', 'student-id'].forEach(function (id) {
-        var input = document.getElementById(id);
-        var empty = !input.value.trim();
-        input.classList.toggle('is-invalid', empty);
-        if (empty) valid = false;
+      form.querySelectorAll('.field-error').forEach(function (note) {
+        note.remove();
+      });
+      rules.forEach(function (rule) {
+        var input = document.getElementById(rule.id);
+        var bad = !rule.test.test(input.value.trim());
+        input.classList.toggle('is-invalid', bad);
+        if (!bad) return;
+        valid = false;
+        showError(input, rule.message);
+        if (rule.clear) input.value = '';
       });
       terms.parentNode.classList.toggle('is-invalid', !terms.checked);
-      if (!terms.checked) valid = false;
+      if (!terms.checked) {
+        valid = false;
+        showError(terms.parentNode, 'Error');
+      }
       if (!selectedTicket) {
         ticketGroup.classList.add('is-invalid');
         valid = false;
       }
+      formError.hidden = valid;
       if (valid) {
         dialog.hidden = false;
         dialogBackdrop.hidden = false;

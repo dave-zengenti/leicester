@@ -46,7 +46,9 @@ a,
   outline: none;
 }
 
-.btn:focus-visible {
+.btn:focus-visible,
+.logo-link:focus-visible,
+.nav-link:focus-visible {
   outline: none;
   box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--purple);
 }
@@ -1231,6 +1233,16 @@ p a {
 .field .is-invalid {
   border-color: var(--red);
   background: #FFF5F4;
+}
+
+.field-error,
+.form-error {
+  color: var(--red);
+  font-size: 14px;
+}
+
+.form-error {
+  margin: 12px 0 0;
 }
 
 .field--qty {

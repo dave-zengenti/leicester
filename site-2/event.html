@@ -99,6 +99,7 @@
             <div class="summary-row"><span>Booking fee</span><span id="summary-fee">&pound;0.00</span></div>
             <div class="summary-row summary-total"><span>Total</span><span id="summary-total">&pound;0.00</span></div>
             <button type="submit" class="btn btn-primary btn-block">Pay now</button>
+            <p class="form-error" id="form-error" hidden>Something went wrong. Please try again.</p>
             <p class="summary-small">Tickets are non-refundable, but you can transfer them to another student until 30 January.</p>
           </div>
 
@@ -174,7 +175,7 @@
             </div>
 
             <div class="terms req">
-              <input type="checkbox" id="terms" name="terms">
+              <input type="checkbox" id="terms" name="terms" tabindex="-1">
               <label for="terms">I agree to the <a href="#/terms">terms and conditions</a></label>
             </div>
           </div>
