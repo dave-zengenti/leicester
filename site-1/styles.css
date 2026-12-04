@@ -1380,3 +1380,182 @@ p a {
 [hidden] {
   display: none !important;
 }
+
+.menu-toggle {
+  display: none;
+}
+
+@media (max-width: 760px) and (pointer: coarse) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .header-inner {
+    position: relative;
+    gap: 12px;
+    height: 64px;
+    overflow: visible;
+  }
+
+  .logo-link img {
+    width: 160px;
+    height: auto;
+  }
+
+  .header-actions {
+    gap: 8px;
+  }
+
+  .header-actions .btn-small {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 44px;
+    padding: 0 14px;
+    border-radius: 999px;
+    background: var(--lavender);
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  .menu-toggle svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .main-nav {
+    display: none;
+  }
+
+  .menu-open .main-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 60;
+    padding: 8px 20px 16px;
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 12px 24px rgba(27, 21, 48, 0.12);
+  }
+
+  .menu-open .nav-link {
+    padding: 14px 0;
+    font-size: 17px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .hero {
+    height: auto;
+    min-height: 0;
+    padding: 40px 0 48px;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 32px;
+  }
+
+  .hero h1,
+  .event-info h1 {
+    font-size: 42px;
+  }
+
+  .hero-ctas,
+  .event-actions,
+  .header-row {
+    flex-wrap: wrap;
+  }
+
+  .quick-actions,
+  .whats-on,
+  .support,
+  .booking-section,
+  .faqs {
+    padding: 48px 0;
+  }
+
+  .section-header h2,
+  .booking-section h2 {
+    font-size: 30px;
+  }
+
+  .cards-row,
+  .events-row,
+  .event-hero-inner,
+  .booking,
+  .links-grid,
+  .footer-top,
+  .footer-fine,
+  .cookie-inner,
+  .modal-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .action-card,
+  .event-card {
+    flex: none;
+    height: auto;
+  }
+
+  .event-title {
+    white-space: normal;
+  }
+
+  .tab-panel {
+    padding: 24px 20px;
+  }
+
+  .links-grid {
+    gap: 10px;
+  }
+
+  .footer-columns {
+    flex-wrap: wrap;
+  }
+
+  .modal,
+  .dialog {
+    width: calc(100% - 32px);
+    padding: 40px 20px 28px;
+  }
+
+  .poster,
+  .poster img {
+    width: 100%;
+    height: auto;
+  }
+
+  .event-facts,
+  .field-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-fields,
+  .summary {
+    width: auto;
+  }
+
+  .booking-fields {
+    padding: 20px;
+  }
+
+  .summary {
+    position: static;
+  }
+
+  .tooltip {
+    width: 220px;
+  }
+}

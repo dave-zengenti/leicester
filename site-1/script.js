@@ -92,3 +92,9 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 });
+
+document.querySelectorAll('.menu-toggle').forEach(function (toggle) {
+  toggle.addEventListener('click', function () {
+    toggle.closest('.site-header').classList.toggle('menu-open');
+  });
+});
